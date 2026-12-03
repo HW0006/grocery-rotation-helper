@@ -1,0 +1,6 @@
+[project]
+name = "grocery-rotation-helper"
+version = "1.0.0"
+description = "Plan rotating grocery baskets and stay under budget"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.10,<2"]

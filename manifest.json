@@ -1,0 +1,27 @@
+{
+  "manifest_version": "0.4",
+  "name": "grocery-rotation-helper",
+  "display_name": "Grocery Rotation Helper",
+  "version": "1.0.0",
+  "description": "Plan rotating grocery baskets and stay under budget. You place the order yourself.",
+  "author": {"name": "HW0006"},
+  "icon": "icon.png",
+  "server": {
+    "type": "uv",
+    "entry_point": "src/server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": ["run", "--directory", "${__dirname}", "src/server.py"]
+    }
+  },
+  "tools": [
+    {"name": "get_order", "description": "Show the next order, checklist and cost against the budget"},
+    {"name": "update_item", "description": "Change a quantity, price or backup"},
+    {"name": "add_item", "description": "Add an item, creating the basket if it is new"},
+    {"name": "remove_item", "description": "Remove an item"},
+    {"name": "set_remove_first", "description": "Choose what to drop first when over budget"},
+    {"name": "update_settings", "description": "Change the store, budget, schedule or delivery preference"},
+    {"name": "reset_plan", "description": "Start again with sample baskets or an empty plan"}
+  ],
+  "compatibility": {"platforms": ["darwin", "win32", "linux"], "runtimes": {"python": ">=3.10"}}
+}

@@ -1,0 +1,32 @@
+{
+  "store": "Green Basket Market (sample)",
+  "budget": 60,
+  "every_days": 14,
+  "delivery": "Morning slot, or the latest slot if there is no morning",
+  "search_url": "",
+  "baskets": {
+    "Basket A": {
+      "items": [
+        {"name": "Roast Chicken", "qty": 2, "unit": "ct", "price": 8.5, "backup": ""},
+        {"name": "Frozen Veggie Bowl", "qty": 2, "unit": "ct", "price": 6.5, "backup": "Frozen Rice Bowl"},
+        {"name": "Salad Greens", "qty": 1, "unit": "ct", "price": 3.5, "backup": ""},
+        {"name": "Cherry Tomatoes", "qty": 1, "unit": "ct", "price": 4, "backup": "Grape Tomatoes"},
+        {"name": "Avocado", "qty": 3, "unit": "ct", "price": 1.5, "backup": ""},
+        {"name": "Lentil Soup", "qty": 2, "unit": "ct", "price": 4, "backup": ""}
+      ],
+      "remove_first": ["Lentil Soup", "Roast Chicken"]
+    },
+    "Basket B": {
+      "items": [
+        {"name": "Salmon Fillet", "qty": 1, "unit": "lb", "price": 13, "backup": "Cod Fillet"},
+        {"name": "Eggs, Dozen", "qty": 1, "unit": "ct", "price": 5, "backup": ""},
+        {"name": "Whole Milk", "qty": 1, "unit": "ct", "price": 6, "backup": ""},
+        {"name": "Sourdough Bread", "qty": 1, "unit": "ct", "price": 5.5, "backup": ""},
+        {"name": "Apples", "qty": 2, "unit": "lb", "price": 2.5, "backup": "Pears"},
+        {"name": "Bananas", "qty": 2, "unit": "lb", "price": 1, "backup": ""},
+        {"name": "Greek Yogurt", "qty": 2, "unit": "ct", "price": 4.5, "backup": ""}
+      ],
+      "remove_first": ["Greek Yogurt", "Sourdough Bread"]
+    }
+  }
+}
